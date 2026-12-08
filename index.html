@@ -2,7 +2,31 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <!-- Title for page head-->
+    <title>CIS223 Howler Sound Board</title>
+    <!--Link style.css-->
+    <link rel="stylesheet" href="styles.css">
+    <!--Load howler.js-->
+    <script src="https://cdn.jsdelivr.net/npm/howler@2.2.4/dist/howler.min.js"></script>
+    <!--Load script.js-->
     <script src="script.js" defer></script>
   </head>
-  <body></body>
+
+  <body>
+    <!--Header for page body-->
+    <h1>Sound Board</h1>
+
+    <!--Buttons for sounds-->
+    <div class="grid">
+      <button data-sound="bass">Bass</button>
+      <button data-sound="clap">Clap</button>
+      <button data-sound="snare">Snare</button>
+      <button data-sound="cymbal">Cymbal</button>
+    </div>
+
+    <!--Volume Bar-->
+    <label>Master volume
+      <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+    </label>
+  </body>
 </html>
